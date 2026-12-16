@@ -10,7 +10,7 @@ Backend: PHP, Laravel, Lumen, Node.js, TypeScript, Fastify.
 
 Frontend: JavaScript, TypeScript, React, Next.js, React Native with Expo, Tailwind CSS.
 
-Database: MySQL, PostgreSQL, Redis, Prisma, Firestore.
+Database: MySQL, PostgreSQL, SQL Server, Redis, Prisma, Firestore.
 
 Also: Docker, AWS, CI/CD, automated tests.
 
